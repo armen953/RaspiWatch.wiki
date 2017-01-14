@@ -1,7 +1,7 @@
 #Notice de configuration 
 Configuration du  Raspberry pour pouvoir héberger le site et utiliser motion
 
-![](https://github.com/armen953/RaspiWatchMVC/blob/master/images/RaspiWatchlogo.png)
+![](https://github.com/armen953/RaspiWatch/blob/master/images/RaspiWatchlogo.png)
 
 ## I-Configuration initiale
 
