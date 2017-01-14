@@ -92,6 +92,7 @@ Code SQL pour créer la table membre :
         pseudo varchar(255) NOT NULL,
         pass varchar(255) NOT NULL,
         date_inscription date NOT NULL
+        admin int(11) NOT NULL DEFAULT '0'
     ) ENGINE=InnoDB DEFAULT CHARSET=latin1; 
 
 phpmyadmin : 
